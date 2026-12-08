@@ -35,15 +35,15 @@ const GALLERY_ITEMS = [
 
 export function GallerySection() {
   return (
-    <section id="gallery" className="bg-[#211B18] py-20 md:py-28">
+    <section id="gallery" className="bg-[#FFFFFF] py-20 md:py-28">
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
           <div>
-            <p className="text-xs font-medium tracking-[0.24em] text-[#C89B54] uppercase">
+            <p className="text-xs font-semibold tracking-[0.24em] text-[#1A4731] uppercase">
               Ambience &amp; Momen
             </p>
-            <h2 className="font-serif-display mt-2 pb-1 text-4xl font-normal text-[#F4EFE6] sm:text-5xl">
-              Suasana Ruang <span className="italic text-[#C89B54]">Ekara</span>
+            <h2 className="font-serif-display mt-2 pb-1 text-4xl font-normal text-[#181A18] sm:text-5xl">
+              Suasana Ruang <span className="italic text-[#8A6220]">Ekara</span>
             </h2>
           </div>
 
@@ -51,9 +51,9 @@ export function GallerySection() {
             href={outletsData.brand.instagramUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex min-h-[44px] items-center gap-2 self-start rounded-md border border-[#C89B54]/60 bg-transparent px-4 py-2 text-xs font-semibold tracking-[0.12em] text-[#F4EFE6] uppercase transition-colors hover:border-[#C89B54] hover:bg-[#161210]"
+            className="inline-flex min-h-[44px] items-center gap-2 self-start rounded-md border border-[#E6E0D4] bg-[#FAF8F4] px-4 py-2 text-xs font-semibold tracking-[0.12em] text-[#181A18] uppercase transition-colors hover:border-[#1A4731] hover:text-[#1A4731]"
           >
-            <InstagramLogo size={18} className="text-[#C89B54]" aria-hidden="true" />
+            <InstagramLogo size={18} className="text-[#1A4731]" aria-hidden="true" />
             <span>{outletsData.brand.instagramHandle}</span>
             <ArrowSquareOut size={15} aria-hidden="true" />
           </a>
@@ -67,7 +67,7 @@ export function GallerySection() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.2 }}
               transition={{ duration: 0.55, delay: idx * 0.08 }}
-              className={`group overflow-hidden rounded-xl border border-[#3A2F29] bg-[#161210] ${item.spanClass}`}
+              className={`group overflow-hidden rounded-xl border border-[#E6E0D4] bg-[#FAF8F4] ${item.spanClass}`}
             >
               <div className="overflow-hidden">
                 <img
@@ -80,10 +80,10 @@ export function GallerySection() {
                 />
               </div>
               <figcaption className="flex flex-wrap items-baseline justify-between gap-2 px-5 py-4">
-                <span className="font-serif-display text-2xl font-normal text-[#F4EFE6] transition-colors group-hover:text-[#C89B54]">
+                <span className="font-serif-display text-2xl font-medium text-[#181A18] transition-colors group-hover:text-[#1A4731]">
                   {item.title}
                 </span>
-                <span className="text-xs text-[#B8ACA0]">{item.subtitle}</span>
+                <span className="text-xs text-[#524E48]">{item.subtitle}</span>
               </figcaption>
             </motion.figure>
           ))}

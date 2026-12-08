@@ -11,29 +11,27 @@
 @import "@fontsource/dm-sans/700.css";
 
 :root {
-  --bg-espresso-deep: #161210;
-  --bg-mahogany-card: #211B18;
-  --bg-walnut-hover: #2D2520;
-  --border-subtle: #3A2F29;
+  --bg-parchment: #FAF8F4;
+  --bg-pure-white: #FFFFFF;
+  --bg-ivory-soft: #F2EFE8;
+  --border-subtle: #E6E0D4;
 
-  --accent-golden-eagle: #C89B54;
-  --accent-gold-hover: #DFB36B;
-  --accent-terracotta: #8C4A32;
+  --accent-emerald: #1A4731;
+  --accent-emerald-hover: #133625;
+  --accent-brass: #8A6220;
 
-  --text-parchment: #F4EFE6;
-  --text-oatmilk: #B8ACA0;
-  --text-muted-accessible: #9B8F84;
+  --text-ink: #181A18;
+  --text-slate: #524E48;
 
-  --status-open: #6BB37E;
-  --status-closed: #E58589;
+  --status-open: #1E6B43;
+  --status-closed: #A8383B;
 }
 
 @layer base {
   html {
-    background-color: var(--bg-espresso-deep);
-    color: var(--text-parchment);
+    background-color: var(--bg-parchment);
+    color: var(--text-ink);
     font-family: "DM Sans", system-ui, -apple-system, sans-serif;
-    font-feature-settings: "ss01" on;
   }
 
   h1, h2, h3, .font-serif-display {
@@ -63,19 +61,19 @@
 
   /* R-32: High-contrast visible focus indicator */
   :focus-visible {
-    outline: 2px solid var(--accent-golden-eagle);
+    outline: 2px solid var(--accent-emerald);
     outline-offset: 3px;
   }
 }
 
-/* Subtle vintage paper/film grain per DESIGN.md (3.5% opacity) */
-.vintage-grain::before {
+/* Very subtle parchment texture (2% opacity) */
+.parchment-grain::before {
   content: "";
   position: fixed;
   inset: 0;
   pointer-events: none;
   z-index: 40;
-  opacity: 0.035;
+  opacity: 0.02;
   background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
 }
 

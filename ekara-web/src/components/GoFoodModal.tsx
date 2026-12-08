@@ -26,19 +26,22 @@ export function GoFoodModal({ open, onClose }: GoFoodModalProps) {
       role="dialog"
       aria-modal="true"
       aria-labelledby="gofood-modal-title"
-      className="fixed inset-0 z-50 flex items-center justify-center bg-[#161210]/85 p-4 backdrop-blur-sm"
+      className="fixed inset-0 z-50 flex items-center justify-center bg-[#181A18]/65 p-4 backdrop-blur-sm"
       onClick={onClose}
     >
       <div
-        className="w-full max-w-lg rounded-xl border border-[#3A2F29] bg-[#211B18] p-6 shadow-2xl"
+        className="w-full max-w-lg rounded-xl border border-[#E6E0D4] bg-[#FFFFFF] p-6 shadow-2xl"
         onClick={(e) => e.stopPropagation()}
       >
-        <div className="flex items-start justify-between gap-4 border-b border-[#3A2F29] pb-4">
+        <div className="flex items-start justify-between gap-4 border-b border-[#E6E0D4] pb-4">
           <div>
-            <h3 id="gofood-modal-title" className="font-serif-display text-2xl font-semibold text-[#F4EFE6]">
+            <h3
+              id="gofood-modal-title"
+              className="font-serif-display text-3xl font-medium text-[#181A18]"
+            >
               Pesan Antar via GoFood
             </h3>
-            <p className="mt-1 text-sm text-[#B8ACA0]">
+            <p className="mt-1 text-sm text-[#524E48]">
               Pilih cabang Ekara terdekat untuk melanjutkan pemesanan.
             </p>
           </div>
@@ -46,7 +49,7 @@ export function GoFoodModal({ open, onClose }: GoFoodModalProps) {
             type="button"
             onClick={onClose}
             aria-label="Tutup pilihan GoFood"
-            className="inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-lg border border-[#3A2F29] bg-[#161210] text-[#F4EFE6] transition-colors hover:border-[#C89B54]"
+            className="inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-md border border-[#E6E0D4] bg-[#FAF8F4] text-[#181A18] transition-colors hover:border-[#1A4731]"
           >
             <X size={20} aria-hidden="true" />
           </button>
@@ -59,13 +62,13 @@ export function GoFoodModal({ open, onClose }: GoFoodModalProps) {
                 href={outlet.gofoodUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex min-h-[56px] items-center justify-between gap-4 rounded-lg border border-[#3A2F29] bg-[#161210] px-4 py-3 transition-colors hover:border-[#C89B54] hover:bg-[#2D2520]"
+                className="flex min-h-[56px] items-center justify-between gap-4 rounded-lg border border-[#E6E0D4] bg-[#FAF8F4] px-4 py-3 transition-colors hover:border-[#1A4731] hover:bg-[#FFFFFF]"
               >
                 <div>
-                  <p className="font-semibold text-[#F4EFE6]">Ekara {outlet.name}</p>
-                  <p className="text-xs text-[#B8ACA0]">{outlet.hoursLabel}</p>
+                  <p className="font-semibold text-[#181A18]">Ekara {outlet.name}</p>
+                  <p className="text-xs text-[#524E48]">{outlet.hoursLabel}</p>
                 </div>
-                <span className="inline-flex shrink-0 items-center gap-1.5 text-sm font-semibold text-[#C89B54]">
+                <span className="inline-flex shrink-0 items-center gap-1.5 text-sm font-semibold text-[#1A4731]">
                   <span>Buka</span>
                   <ArrowSquareOut size={16} aria-hidden="true" />
                 </span>
@@ -74,7 +77,7 @@ export function GoFoodModal({ open, onClose }: GoFoodModalProps) {
           ))}
         </ul>
 
-        <p className="mt-4 text-xs leading-relaxed text-[#9B8F84]">
+        <p className="mt-4 text-xs leading-relaxed text-[#524E48]">
           Catatan: Harga pada platform pesan antar dapat sedikit berbeda dari harga dine-in.
         </p>
       </div>
