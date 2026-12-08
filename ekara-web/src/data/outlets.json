@@ -1,0 +1,74 @@
+{
+  "brand": {
+    "name": "Ekara Coffee & Eatery",
+    "shortName": "EKARA",
+    "tagline": "Your Coffee. Your Home. Your Sanctuary.",
+    "whatsappNumber": "6282240933440",
+    "whatsappDisplay": "0822-4093-3440",
+    "instagramHandle": "@ekaracoffee",
+    "instagramUrl": "https://www.instagram.com/ekaracoffee/",
+    "linktreeUrl": "https://linktr.ee/ekaracoffee"
+  },
+  "outlets": [
+    {
+      "id": "bukit-jarian",
+      "name": "Bukit Jarian",
+      "badge": "Flagship",
+      "address": "Jl. Bukit Jarian No.17, Hegarmanah, Kec. Cidadap, Kota Bandung, Jawa Barat 40141",
+      "openHour": 8,
+      "closeHour": 26,
+      "hoursLabel": "Setiap Hari, 08.00 - 02.00 WIB",
+      "rating": "4.7 / 5 (1.800+ ulasan Google Maps)",
+      "vibeTags": ["Hogwarts Vibes", "Billiard Table", "Open Until 2 AM"],
+      "description": "Cabang utama bernuansa vintage dan dark academia dengan area indoor nyaman, outdoor luas, dan meja biliar yang ramai oleh mahasiswa Ciumbuleuit.",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ekara+Coffee+Jl+Bukit+Jarian+No+17+Bandung",
+      "gofoodUrl": "https://gofood.co.id/bandung/restaurant/ekara-ekspress-ciumbuleuit-26772adb-ede0-4abf-aee4-80ee0a0d80b1",
+      "image": "/images/hero-sanctuary.svg"
+    },
+    {
+      "id": "gunung-kencana",
+      "name": "Gunung Kencana",
+      "badge": "WFC Sanctuary",
+      "address": "Jl. Gunung Kencana, Ciumbuleuit, Kec. Cidadap, Kota Bandung, Jawa Barat 40141",
+      "openHour": 8,
+      "closeHour": 23,
+      "hoursLabel": "Setiap Hari, 08.00 - 23.00 WIB",
+      "rating": "4.6 / 5 (770+ ulasan Google Maps)",
+      "vibeTags": ["WFC Friendly", "Quiet & Intimate", "Ciumbuleuit"],
+      "description": "Suasana lebih tenang dan intim di kawasan Ciumbuleuit, dirancang untuk fokus kerja remote, membaca, atau belajar seharian.",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ekara+Coffee+Jl+Gunung+Kencana+Ciumbuleuit+Bandung",
+      "gofoodUrl": "https://gofood.co.id/bandung/restaurant/ekara-ekspress-ciumbuleuit-26772adb-ede0-4abf-aee4-80ee0a0d80b1",
+      "image": "/images/billiard-lounge.svg"
+    },
+    {
+      "id": "lodaya",
+      "name": "Lodaya (Banteng)",
+      "badge": "Early to Late",
+      "address": "Jl. Banteng No.62, Malabar, Kec. Lengkong, Kota Bandung, Jawa Barat 40264",
+      "openHour": 7,
+      "closeHour": 26,
+      "hoursLabel": "Setiap Hari, 07.00 - 02.00 WIB",
+      "rating": "4.7 / 5 (270+ ulasan Google Maps)",
+      "vibeTags": ["Buka 07.00 WIB", "Open Until 2 AM", "Central South"],
+      "description": "Cabang strategis di area Lengkong yang buka paling pagi pukul 07.00 WIB hingga pukul 02.00 dini hari.",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ekara+Coffee+Jl+Banteng+No+62+Malabar+Bandung",
+      "gofoodUrl": "https://linktr.ee/ekaracoffee",
+      "image": "/images/signature-coffee.svg"
+    },
+    {
+      "id": "panaitan",
+      "name": "Panaitan",
+      "badge": "City Center",
+      "address": "Jl. Panaitan No.14, Kb. Pisang, Kec. Sumur Bandung, Kota Bandung, Jawa Barat 40112",
+      "openHour": 7,
+      "closeHour": 22,
+      "hoursLabel": "Setiap Hari, 07.00 - 22.00 WIB",
+      "rating": "4.7 / 5 (Google Maps)",
+      "vibeTags": ["Morning Coffee", "Meeting Spot", "Sumur Bandung"],
+      "description": "Berlokasi di pusat kota Sumur Bandung, ideal untuk kopi pagi sebelum beraktivitas maupun pertemuan kerja santai.",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ekara+Coffee+Jl+Panaitan+No+14+Bandung",
+      "gofoodUrl": "https://linktr.ee/ekaracoffee",
+      "image": "/images/signature-food.svg"
+    }
+  ]
+}

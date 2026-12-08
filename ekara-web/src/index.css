@@ -1,0 +1,83 @@
+@import "tailwindcss";
+@import "@fontsource/playfair-display/600.css";
+@import "@fontsource/playfair-display/700.css";
+@import "@fontsource/plus-jakarta-sans/400.css";
+@import "@fontsource/plus-jakarta-sans/500.css";
+@import "@fontsource/plus-jakarta-sans/600.css";
+@import "@fontsource/plus-jakarta-sans/700.css";
+
+:root {
+  --bg-espresso-deep: #161210;
+  --bg-mahogany-card: #211B18;
+  --bg-walnut-hover: #2D2520;
+  --border-subtle: #3A2F29;
+
+  --accent-golden-eagle: #C89B54;
+  --accent-gold-hover: #DFB36B;
+  --accent-terracotta: #8C4A32;
+
+  --text-parchment: #F4EFE6;
+  --text-oatmilk: #B8ACA0;
+  --text-muted-accessible: #9B8F84;
+
+  --status-open: #6BB37E;
+  --status-closed: #E58589;
+}
+
+@layer base {
+  html {
+    background-color: var(--bg-espresso-deep);
+    color: var(--text-parchment);
+    font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  }
+
+  h1, h2, h3, .font-serif-display {
+    font-family: "Playfair Display", Georgia, serif;
+  }
+
+  /* R-39: Pointer cursor on all enabled interactive controls */
+  a[href],
+  button:not(:disabled),
+  summary,
+  select:not(:disabled),
+  label[for],
+  input[type="checkbox"]:not(:disabled),
+  input[type="radio"]:not(:disabled),
+  [role="button"]:not([aria-disabled="true"]),
+  [role="tab"]:not([aria-disabled="true"]) {
+    cursor: pointer;
+  }
+
+  button:disabled,
+  select:disabled,
+  input:disabled,
+  [aria-disabled="true"] {
+    cursor: not-allowed;
+  }
+
+  /* R-32: High-contrast visible focus indicator */
+  :focus-visible {
+    outline: 2px solid var(--accent-golden-eagle);
+    outline-offset: 3px;
+  }
+}
+
+/* Subtle vintage paper/film grain per DESIGN.md (3.5% opacity) */
+.vintage-grain::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 40;
+  opacity: 0.035;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

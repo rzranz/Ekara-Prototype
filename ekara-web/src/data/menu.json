@@ -1,0 +1,510 @@
+{
+  "categories": [
+    "All",
+    "Es Kopi Susu",
+    "Coffee",
+    "Non-Coffee",
+    "Tea",
+    "Rice Dish",
+    "Warisan Nusantara",
+    "Pasta",
+    "Lite Bites",
+    "Paket Bundle"
+  ],
+  "items": [
+    {
+      "id": "iced-golden-eagle",
+      "name": "Iced Golden Eagle",
+      "category": "Es Kopi Susu",
+      "price": 25000,
+      "description": "Espresso bold berpadu susu creamy dan manisnya gula aren yang lembut.",
+      "badges": ["Best Seller", "Signature"],
+      "featured": true
+    },
+    {
+      "id": "iced-flying-lion",
+      "name": "Iced Flying Lion",
+      "category": "Es Kopi Susu",
+      "price": 27000,
+      "description": "Espresso dengan seasalt gurih dan butterscotch yang lembut.",
+      "badges": ["Best Seller", "Signature"],
+      "featured": true
+    },
+    {
+      "id": "iced-nusantara",
+      "name": "Iced Nusantara",
+      "category": "Es Kopi Susu",
+      "price": 25000,
+      "description": "Espresso kaya rasa dengan sentuhan manis dan buttery dari caramelized butterscotch.",
+      "badges": ["Best Seller"]
+    },
+    {
+      "id": "iced-the-walking-dead",
+      "name": "Iced The Walking Dead",
+      "category": "Es Kopi Susu",
+      "price": 25000,
+      "description": "Espresso dan racikan tiga jenis susu yang manis, creamy, dan umami.",
+      "badges": ["Best Seller"]
+    },
+    {
+      "id": "iced-kumara",
+      "name": "Iced Kumara",
+      "category": "Es Kopi Susu",
+      "price": 25000,
+      "description": "Espresso bold dengan susu creamy dan aroma hangat kayu manis, pala, serta cengkeh.",
+      "badges": ["Signature"],
+      "featured": true
+    },
+    {
+      "id": "bundle-2-es-kopi",
+      "name": "2 Es Kopi (All Variant)",
+      "category": "Paket Bundle",
+      "price": 48000,
+      "description": "Pilihan dua Es Kopi Susu favorit dari semua varian signature Ekara.",
+      "badges": ["Sharing"]
+    },
+    {
+      "id": "bundle-5-es-kopi",
+      "name": "5 Es Kopi (All Variant)",
+      "category": "Paket Bundle",
+      "price": 120000,
+      "description": "Paket lima gelas Es Kopi Susu semua varian untuk nongkrong atau WFC bareng.",
+      "badges": ["Sharing"]
+    },
+    {
+      "id": "bundle-10-es-kopi",
+      "name": "10 Es Kopi (All Variant)",
+      "category": "Paket Bundle",
+      "price": 230000,
+      "description": "Paket sepuluh gelas Es Kopi Susu semua varian untuk acara komunitas atau kantor.",
+      "badges": ["Sharing"]
+    },
+    {
+      "id": "bundle-golden-eagle-roti-bakar",
+      "name": "2 Es Kopi Golden Eagle + Roti Bakar",
+      "category": "Paket Bundle",
+      "price": 75000,
+      "description": "Dua Iced Golden Eagle ditemani seporsi roti bakar hangat untuk dinikmati berdua.",
+      "badges": ["Sharing", "Best Seller"]
+    },
+    {
+      "id": "iced-americano",
+      "name": "Iced Americano",
+      "category": "Coffee",
+      "price": 22000,
+      "description": "Ekstraksi double espresso dengan air dingin yang bersih dan menyegarkan.",
+      "badges": []
+    },
+    {
+      "id": "iced-black-eagle",
+      "name": "Iced Black Eagle",
+      "category": "Coffee",
+      "price": 25000,
+      "description": "Kopi hitam dingin dengan lapisan creamy sweet foam lembut di atasnya.",
+      "badges": ["Signature"]
+    },
+    {
+      "id": "iced-latte",
+      "name": "Iced Latte",
+      "category": "Coffee",
+      "price": 29000,
+      "description": "Espresso seimbang dengan susu segar dingin tanpa tambahan pemanis.",
+      "badges": []
+    },
+    {
+      "id": "seasalt-latte",
+      "name": "Seasalt Latte",
+      "category": "Coffee",
+      "price": 36000,
+      "description": "Cafe latte klasik dengan sentuhan krim seasalt gurih di atasnya.",
+      "badges": []
+    },
+    {
+      "id": "mineral-water",
+      "name": "Mineral Water",
+      "category": "Non-Coffee",
+      "price": 5000,
+      "description": "Air mineral botol dingin.",
+      "badges": []
+    },
+    {
+      "id": "choco-rhum",
+      "name": "Choco Rhum (Non-Alkohol)",
+      "category": "Non-Coffee",
+      "price": 34000,
+      "description": "Cokelat pekat creamy dengan aroma rhum non-alkohol yang hangat.",
+      "badges": []
+    },
+    {
+      "id": "dark-chocolate",
+      "name": "Dark Chocolate",
+      "category": "Non-Coffee",
+      "price": 34000,
+      "description": "Minuman cokelat hitam pekat dengan rasa manis yang terkontrol.",
+      "badges": []
+    },
+    {
+      "id": "choco-mint",
+      "name": "Choco Mint",
+      "category": "Non-Coffee",
+      "price": 34000,
+      "description": "Perpaduan cokelat klasik dengan kesegaran daun mint yang sejuk.",
+      "badges": []
+    },
+    {
+      "id": "cotton-candy",
+      "name": "Cotton Candy",
+      "category": "Non-Coffee",
+      "price": 34000,
+      "description": "Minuman susu manis lembut bernuansa permen kapas.",
+      "badges": []
+    },
+    {
+      "id": "matcha-latte",
+      "name": "Matcha Latte",
+      "category": "Non-Coffee",
+      "price": 34000,
+      "description": "Bubuk matcha pilihan berpadu susu segar yang lembut.",
+      "badges": []
+    },
+    {
+      "id": "earl-grey-latte",
+      "name": "Earl Grey Latte",
+      "category": "Non-Coffee",
+      "price": 34000,
+      "description": "Teh Earl Grey aromatik dengan susu creamy dan sentuhan bergamot.",
+      "badges": []
+    },
+    {
+      "id": "black-charcoal-latte",
+      "name": "Black Charcoal Latte",
+      "category": "Non-Coffee",
+      "price": 34000,
+      "description": "Susu latte lembut dengan activated charcoal yang ringan di lidah.",
+      "badges": []
+    },
+    {
+      "id": "popcorn-caramel",
+      "name": "Popcorn Caramel",
+      "category": "Non-Coffee",
+      "price": 34000,
+      "description": "Minuman susu creamy dengan rasa karamel dan aroma popcorn panggang.",
+      "badges": []
+    },
+    {
+      "id": "iced-tea",
+      "name": "Iced Tea",
+      "category": "Tea",
+      "price": 24000,
+      "description": "Teh seduh dingin klasik dengan aroma daun teh yang bersih.",
+      "badges": []
+    },
+    {
+      "id": "iced-lychee-tea",
+      "name": "Iced Lychee Tea",
+      "category": "Tea",
+      "price": 25000,
+      "description": "Teh dingin segar dengan sirup dan buah leci utuh.",
+      "badges": ["Best Seller"]
+    },
+    {
+      "id": "iced-strawberry-peach-tea",
+      "name": "Iced Strawberry Peach Tea",
+      "category": "Tea",
+      "price": 25000,
+      "description": "Kombinasi teh dingin dengan rasa stroberi dan buah persik yang cerah.",
+      "badges": []
+    },
+    {
+      "id": "iced-lemon-tea",
+      "name": "Iced Lemon Tea",
+      "category": "Tea",
+      "price": 25000,
+      "description": "Teh seduh dingin dengan perasan lemon segar.",
+      "badges": []
+    },
+    {
+      "id": "mango-tea",
+      "name": "Mango Tea",
+      "category": "Tea",
+      "price": 25000,
+      "description": "Teh dingin beraroma mangga manis yang ringan.",
+      "badges": []
+    },
+    {
+      "id": "passion-fruit-tea",
+      "name": "Passion Fruit Tea",
+      "category": "Tea",
+      "price": 25000,
+      "description": "Teh segar dengan rasa markisa asam manis yang menyegarkan.",
+      "badges": []
+    },
+    {
+      "id": "dabu-dabu-chicken-rice",
+      "name": "Dabu-Dabu Chicken Rice",
+      "category": "Rice Dish",
+      "price": 35000,
+      "description": "Nasi hangat dengan ayam goreng renyah dan sambal dabu-dabu segar.",
+      "badges": []
+    },
+    {
+      "id": "teriyaki-chicken-beef-rice",
+      "name": "Teriyaki Chicken / Beef Rice",
+      "category": "Rice Dish",
+      "price": 35000,
+      "description": "Nasi hangat dengan pilihan ayam atau daging sapi saus teriyaki gurih manis.",
+      "badges": []
+    },
+    {
+      "id": "chicken-curry-rice",
+      "name": "Chicken Curry Rice",
+      "category": "Rice Dish",
+      "price": 35000,
+      "description": "Chicken katsu renyah, saus kari Jepang hangat, dan telur popcorn di atas nasi.",
+      "badges": ["Best Seller"]
+    },
+    {
+      "id": "cabai-garam-chicken-rice",
+      "name": "Cabai Garam Chicken Rice",
+      "category": "Rice Dish",
+      "price": 36000,
+      "description": "Ayam tumis bawang putih dan cabai garam gurih di atas nasi hangat.",
+      "badges": []
+    },
+    {
+      "id": "sambal-matah-chicken-rice",
+      "name": "Sambal Matah Chicken Rice",
+      "category": "Rice Dish",
+      "price": 37000,
+      "description": "Ayam gurih dengan sambal matah iris segar khas Bali.",
+      "badges": []
+    },
+    {
+      "id": "green-curry-chicken-rice",
+      "name": "Green Curry Chicken Rice",
+      "category": "Rice Dish",
+      "price": 37000,
+      "description": "Ayam dengan saus kari hijau aromatik dan nasi hangat.",
+      "badges": []
+    },
+    {
+      "id": "chicken-salted-egg",
+      "name": "Chicken Salted Egg",
+      "category": "Rice Dish",
+      "price": 38000,
+      "description": "Potongan ayam renyah berbalut saus telur asin creamy.",
+      "badges": []
+    },
+    {
+      "id": "truffle-mentai-chicken",
+      "name": "Truffle Mentai Chicken",
+      "category": "Rice Dish",
+      "price": 39000,
+      "description": "Ayam panggang dengan saus mentai gurih beraroma truffle.",
+      "badges": []
+    },
+    {
+      "id": "baked-chicken-mentai",
+      "name": "Baked Chicken Mentai",
+      "category": "Rice Dish",
+      "price": 40000,
+      "description": "Nasi ayam panggang berlapis saus mentai dan lelehan keju mozzarella.",
+      "badges": []
+    },
+    {
+      "id": "butter-rice",
+      "name": "Butter Rice",
+      "category": "Rice Dish",
+      "price": 40000,
+      "description": "Baked buttery rice dengan daging sapi cincang, mozzarella, dan white sauce.",
+      "badges": []
+    },
+    {
+      "id": "gyudon-sambal-matah",
+      "name": "Gyudon Sambal Matah",
+      "category": "Rice Dish",
+      "price": 46000,
+      "description": "Irisan daging sapi tipis gurih di atas nasi dengan sambal matah segar.",
+      "badges": []
+    },
+    {
+      "id": "nasi-oseng-daging",
+      "name": "Nasi Oseng Daging",
+      "category": "Rice Dish",
+      "price": 46000,
+      "description": "Tumisan daging sapi berbumbu gurih pedas disajikan dengan nasi hangat.",
+      "badges": []
+    },
+    {
+      "id": "beef-stroganoff",
+      "name": "Beef Stroganoff",
+      "category": "Rice Dish",
+      "price": 60000,
+      "description": "Sliced tenderloin lembut dalam white sauce creamy, jamur, dan butter rice hangat.",
+      "badges": ["Signature", "Best Seller"],
+      "featured": true
+    },
+    {
+      "id": "nasi-goreng-bali",
+      "name": "Nasi Goreng Bali",
+      "category": "Warisan Nusantara",
+      "price": 30000,
+      "description": "Nasi goreng rempah disajikan dengan sambal matah segar.",
+      "badges": []
+    },
+    {
+      "id": "nasi-goreng-ayam-suwir",
+      "name": "Nasi Goreng Ayam Suwir",
+      "category": "Warisan Nusantara",
+      "price": 30000,
+      "description": "Nasi goreng gurih dengan suwiran ayam berbumbu.",
+      "badges": []
+    },
+    {
+      "id": "nasi-goreng-smoked-beef",
+      "name": "Nasi Goreng Smoked Beef",
+      "category": "Warisan Nusantara",
+      "price": 30000,
+      "description": "Nasi goreng klasik dengan potongan smoked beef aromatik.",
+      "badges": []
+    },
+    {
+      "id": "nasi-goreng-kampung",
+      "name": "Nasi Goreng Kampung",
+      "category": "Warisan Nusantara",
+      "price": 30000,
+      "description": "Nasi goreng rumahan tradisional dengan bumbu bawang dan terasi ringan.",
+      "badges": []
+    },
+    {
+      "id": "nasi-goreng-bumbu-padang",
+      "name": "Nasi Goreng Bumbu Padang",
+      "category": "Warisan Nusantara",
+      "price": 50000,
+      "description": "Nasi goreng kaya rempah khas Padang dengan irisan daging sapi.",
+      "badges": ["Signature"]
+    },
+    {
+      "id": "nasi-goreng-kecombrang",
+      "name": "Nasi Goreng Kecombrang",
+      "category": "Warisan Nusantara",
+      "price": 50000,
+      "description": "Nasi goreng wangi bunga kecombrang lengkap dengan telur ceplok dan ayam goreng.",
+      "badges": ["Signature"]
+    },
+    {
+      "id": "tuna-aglio-e-olio",
+      "name": "Tuna Aglio E Olio",
+      "category": "Pasta",
+      "price": 40000,
+      "description": "Spaghetti tumis bawang putih, minyak zaitun, cabai kering, dan potongan tuna.",
+      "badges": []
+    },
+    {
+      "id": "chicken-balinese-pasta",
+      "name": "Chicken Balinese Pasta",
+      "category": "Pasta",
+      "price": 40000,
+      "description": "Pasta fusion dengan ayam dan bumbu rempah khas Bali.",
+      "badges": []
+    },
+    {
+      "id": "smoked-beef-aglio-e-olio",
+      "name": "Smoked Beef Aglio E Olio",
+      "category": "Pasta",
+      "price": 45000,
+      "description": "Spaghetti aglio e olio gurih dengan irisan smoked beef.",
+      "badges": []
+    },
+    {
+      "id": "carbonara-truffle-oil",
+      "name": "Carbonara Truffle Oil",
+      "category": "Pasta",
+      "price": 50000,
+      "description": "Pasta saus krim carbonara klasik dengan sentuhan minyak truffle aromatik.",
+      "badges": ["Best Seller"]
+    },
+    {
+      "id": "mac-n-cheese",
+      "name": "Mac N Cheese",
+      "category": "Pasta",
+      "price": 50000,
+      "description": "Makaroni panggang dengan saus keju creamy yang pekat.",
+      "badges": []
+    },
+    {
+      "id": "homemade-fresh-fries",
+      "name": "Homemade Fresh Fries",
+      "category": "Lite Bites",
+      "price": 23000,
+      "priceLabel": "Rp 23.000 / Sharing Rp 43.000",
+      "description": "Kentang goreng potong segar buatan dapur Ekara, tersedia porsi sharing.",
+      "badges": ["Sharing"]
+    },
+    {
+      "id": "onion-rings",
+      "name": "Onion Rings",
+      "category": "Lite Bites",
+      "price": 23000,
+      "priceLabel": "Rp 23.000 / Sharing Rp 43.000",
+      "description": "Bawang bombai goreng tepung renyah, tersedia dalam porsi personal dan sharing.",
+      "badges": ["Sharing"]
+    },
+    {
+      "id": "deep-fried-mushroom",
+      "name": "Deep Fried Mushroom",
+      "category": "Lite Bites",
+      "price": 26000,
+      "description": "Jamur goreng tepung renyah disajikan dengan saus celup gurih.",
+      "badges": []
+    },
+    {
+      "id": "telur-gulung",
+      "name": "Telur Gulung",
+      "category": "Lite Bites",
+      "price": 26000,
+      "description": "Camilan nostalgia telur gulung hangat untuk teman ngobrol malam.",
+      "badges": []
+    },
+    {
+      "id": "popcorn-chicken",
+      "name": "Popcorn Chicken",
+      "category": "Lite Bites",
+      "price": 30000,
+      "description": "Potongan ayam kecil goreng renyah berbumbu gurih.",
+      "badges": []
+    },
+    {
+      "id": "chicken-wings",
+      "name": "Chicken Wings",
+      "category": "Lite Bites",
+      "price": 30000,
+      "description": "Sayap ayam goreng berbumbu gurih untuk camilan meja.",
+      "badges": []
+    },
+    {
+      "id": "tahu-cabai-garam",
+      "name": "Tahu Cabai Garam",
+      "category": "Lite Bites",
+      "price": 30000,
+      "description": "Tahu goreng renyah tumis bawang putih dan cabai garam.",
+      "badges": []
+    },
+    {
+      "id": "three-kind-fritters",
+      "name": "Three Kind Fritters",
+      "category": "Lite Bites",
+      "price": 43000,
+      "description": "Platter kombinasi chicken popcorn, fried mushroom, dan fresh fries untuk berbagi.",
+      "badges": ["Sharing", "Best Seller"]
+    },
+    {
+      "id": "truffle-fries",
+      "name": "Truffle Fries",
+      "category": "Lite Bites",
+      "price": 50000,
+      "description": "Kentang goreng renyah dengan balutan truffle oil dan taburan keju.",
+      "badges": ["Sharing"]
+    }
+  ]
+}
