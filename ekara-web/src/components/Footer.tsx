@@ -5,9 +5,19 @@ export function Footer() {
     <footer className="bg-[#161210] py-12">
       <div className="mx-auto flex max-w-7xl flex-col justify-between gap-8 px-4 sm:px-6 md:flex-row md:items-start lg:px-8">
         <div>
-          <p className="font-serif-display text-2xl font-bold tracking-wider text-[#F4EFE6]">
-            EKARA COFFEE &amp; EATERY
-          </p>
+          <div className="flex items-center gap-3">
+            <img
+              src="/ekara-icon.png"
+              alt="Logo Ekara Coffee & Eatery"
+              width={36}
+              height={36}
+              loading="lazy"
+              className="h-9 w-9 rounded-full border border-[#3A2F29]"
+            />
+            <p className="font-serif-display text-2xl font-bold tracking-wider text-[#F4EFE6]">
+              EKARA COFFEE &amp; EATERY
+            </p>
+          </div>
           <p className="mt-2 text-sm text-[#C89B54]">{outletsData.brand.tagline}</p>
           <p className="mt-3 max-w-md text-xs leading-relaxed text-[#9B8F84]">
             Bukit Jarian · Gunung Kencana · Lodaya (Banteng) · Panaitan, Bandung.

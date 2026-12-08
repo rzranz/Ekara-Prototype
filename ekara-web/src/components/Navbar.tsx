@@ -33,12 +33,21 @@ export function Navbar() {
       <div className="mx-auto flex h-[68px] max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
         <a
           href="#top"
-          className="flex items-baseline gap-2.5 text-[#F4EFE6] transition-colors hover:text-[#DFB36B]"
+          className="flex items-center gap-3 text-[#F4EFE6] transition-colors hover:text-[#DFB36B]"
           aria-label="Ekara Coffee & Eatery Beranda"
         >
-          <span className="font-serif-display text-2xl font-bold tracking-wider">EKARA</span>
-          <span className="hidden text-xs font-medium tracking-[0.14em] text-[#B8ACA0] uppercase sm:inline">
-            Coffee &amp; Eatery
+          <img
+            src="/ekara-icon.png"
+            alt=""
+            width={34}
+            height={34}
+            className="h-[34px] w-[34px] rounded-full border border-[#3A2F29]"
+          />
+          <span className="flex items-baseline gap-2.5">
+            <span className="font-serif-display text-2xl font-bold tracking-wider">EKARA</span>
+            <span className="hidden text-xs font-medium tracking-[0.14em] text-[#B8ACA0] uppercase sm:inline">
+              Coffee &amp; Eatery
+            </span>
           </span>
         </a>
 
