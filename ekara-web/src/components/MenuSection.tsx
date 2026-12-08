@@ -50,7 +50,7 @@ export function MenuSection() {
             <p className="text-xs font-semibold tracking-[0.22em] text-[#C89B54] uppercase">
               Katalog Menu Digital
             </p>
-            <h2 className="font-serif-display mt-2 pb-1 text-3xl font-semibold text-[#F4EFE6] sm:text-5xl">
+            <h2 className="font-serif-display mt-2 pb-1 text-4xl font-normal text-[#F4EFE6] sm:text-5xl">
               Kopi, Teh, dan <span className="italic text-[#C89B54]">Sajian Dapur</span>
             </h2>
             <p className="mt-2 max-w-[58ch] text-sm text-[#B8ACA0] sm:text-base">

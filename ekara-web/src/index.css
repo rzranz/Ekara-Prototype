@@ -1,12 +1,14 @@
 @import "tailwindcss";
-@import "@fontsource/playfair-display/600.css";
-@import "@fontsource/playfair-display/600-italic.css";
-@import "@fontsource/playfair-display/700.css";
-@import "@fontsource/playfair-display/700-italic.css";
-@import "@fontsource/plus-jakarta-sans/400.css";
-@import "@fontsource/plus-jakarta-sans/500.css";
-@import "@fontsource/plus-jakarta-sans/600.css";
-@import "@fontsource/plus-jakarta-sans/700.css";
+@import "@fontsource/cormorant-garamond/300.css";
+@import "@fontsource/cormorant-garamond/400.css";
+@import "@fontsource/cormorant-garamond/400-italic.css";
+@import "@fontsource/cormorant-garamond/500.css";
+@import "@fontsource/cormorant-garamond/600.css";
+@import "@fontsource/cormorant-garamond/600-italic.css";
+@import "@fontsource/cormorant-garamond/700.css";
+@import "@fontsource/dm-sans/400.css";
+@import "@fontsource/dm-sans/500.css";
+@import "@fontsource/dm-sans/700.css";
 
 :root {
   --bg-espresso-deep: #161210;
@@ -30,11 +32,13 @@
   html {
     background-color: var(--bg-espresso-deep);
     color: var(--text-parchment);
-    font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+    font-family: "DM Sans", system-ui, -apple-system, sans-serif;
+    font-feature-settings: "ss01" on;
   }
 
   h1, h2, h3, .font-serif-display {
-    font-family: "Playfair Display", Georgia, serif;
+    font-family: "Cormorant Garamond", Georgia, serif;
+    letter-spacing: -0.01em;
   }
 
   /* R-39: Pointer cursor on all enabled interactive controls */

@@ -80,8 +80,8 @@ export function RsvpSection({ preselectedOutlet }: RsvpSectionProps) {
           <p className="text-xs font-semibold tracking-[0.15em] text-[#C89B54] uppercase">
             Reservasi Meja
           </p>
-          <h2 className="font-serif-display mt-2 text-3xl font-semibold text-[#F4EFE6] sm:text-4xl">
-            Amankan Meja Sebelum Tiba
+          <h2 className="font-serif-display mt-2 pb-1 text-4xl font-normal text-[#F4EFE6] sm:text-5xl">
+            Amankan Meja <span className="italic text-[#C89B54]">Sebelum Tiba</span>
           </h2>
           <p className="mt-4 text-sm leading-relaxed text-[#B8ACA0] sm:text-base">
             Datang bersama rombongan, butuh sudut tenang untuk WFC, atau ingin memesan area dekat

@@ -4,31 +4,31 @@ import outletsData from '../data/outlets.json';
 
 const GALLERY_ITEMS = [
   {
-    src: '/images/billiard-lounge.svg',
-    alt: 'Meja biliar dan sudut santai malam hari di Ekara Coffee',
-    title: 'Billiard & Late-Night Lounge',
-    subtitle: 'Bukit Jarian · Buka hingga 02.00 WIB',
+    src: '/images/ekara-drink.jpg',
+    alt: 'Es Kopi Susu Golden Eagle dan roti bakar khas Ekara Coffee & Eatery',
+    title: 'Iced Golden Eagle & Roti Bakar',
+    subtitle: 'Menu Signature Ekara · Foto Resmi',
     spanClass: 'lg:col-span-7',
   },
   {
-    src: '/images/signature-coffee.svg',
-    alt: 'Racikan signature Iced Golden Eagle dan Iced Flying Lion',
-    title: 'Signature Es Kopi Susu',
-    subtitle: 'Gula aren, seasalt & butterscotch',
+    src: '/images/hogwarts-library.jpg',
+    alt: 'Lorong rak buku kayu gelap dan cermin klasik ala Hogwarts',
+    title: 'Dark Academia Corridor',
+    subtitle: 'Inspirasi Suasana Bukit Jarian',
     spanClass: 'lg:col-span-5',
   },
   {
-    src: '/images/signature-food.svg',
-    alt: 'Sajian hangat Beef Stroganoff dan butter rice',
-    title: 'Eatery & Comfort Food',
-    subtitle: 'Rice Dish, Warisan Nusantara, Pasta',
+    src: '/images/study-corner.jpg',
+    alt: 'Ruang baca tenang dengan meja kayu klasik dan lampu gantung',
+    title: 'Quiet WFC & Study Room',
+    subtitle: 'Suasana Gunung Kencana & Panaitan',
     spanClass: 'lg:col-span-5',
   },
   {
-    src: '/images/hero-sanctuary.svg',
-    alt: 'Sudut arsitektur vintage dark academia Ekara Coffee',
-    title: 'Vintage Sanctuary Corner',
-    subtitle: 'Interior kayu hangat & spot WFC',
+    src: '/images/night-cafe.jpg',
+    alt: 'Tampilan kafe dua lantai dengan pencahayaan hangat di malam hari',
+    title: 'Warm Late-Night Sanctuary',
+    subtitle: 'Buka Hingga 02.00 WIB',
     spanClass: 'lg:col-span-7',
   },
 ];
@@ -39,10 +39,10 @@ export function GallerySection() {
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
           <div>
-            <p className="text-xs font-semibold tracking-[0.22em] text-[#C89B54] uppercase">
+            <p className="text-xs font-medium tracking-[0.24em] text-[#C89B54] uppercase">
               Ambience &amp; Momen
             </p>
-            <h2 className="font-serif-display mt-2 pb-1 text-3xl font-semibold text-[#F4EFE6] sm:text-5xl">
+            <h2 className="font-serif-display mt-2 pb-1 text-4xl font-normal text-[#F4EFE6] sm:text-5xl">
               Suasana Ruang <span className="italic text-[#C89B54]">Ekara</span>
             </h2>
           </div>
@@ -59,10 +59,6 @@ export function GallerySection() {
           </a>
         </div>
 
-        <p className="mt-3 text-xs text-[#9B8F84]">
-          Menampilkan ilustrasi konsep editorial sambil menunggu dokumentasi foto resmi dari tim Ekara.
-        </p>
-
         <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-12">
           {GALLERY_ITEMS.map((item, idx) => (
             <motion.figure
@@ -77,14 +73,14 @@ export function GallerySection() {
                 <img
                   src={item.src}
                   alt={item.alt}
-                  width={800}
-                  height={600}
+                  width={1200}
+                  height={900}
                   loading="lazy"
-                  className="h-64 w-full object-cover transition-transform duration-700 group-hover:scale-105 sm:h-72"
+                  className="h-64 w-full object-cover transition-transform duration-700 group-hover:scale-105 sm:h-80"
                 />
               </div>
               <figcaption className="flex flex-wrap items-baseline justify-between gap-2 px-5 py-4">
-                <span className="font-serif-display text-lg font-semibold text-[#F4EFE6] transition-colors group-hover:text-[#C89B54]">
+                <span className="font-serif-display text-2xl font-normal text-[#F4EFE6] transition-colors group-hover:text-[#C89B54]">
                   {item.title}
                 </span>
                 <span className="text-xs text-[#B8ACA0]">{item.subtitle}</span>

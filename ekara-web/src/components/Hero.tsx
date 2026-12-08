@@ -13,34 +13,28 @@ export function Hero() {
       id="top"
       className="relative flex min-h-[100dvh] items-center justify-center overflow-hidden bg-[#161210] pt-20 pb-16"
     >
-      {/* Atmospheric Hogwarts Dark Academia backdrop */}
+      {/* Full-bleed atmospheric cafe photography */}
+      <img
+        src="/images/night-cafe.jpg"
+        alt="Suasana hangat Ekara Coffee & Eatery di malam hari"
+        width={1400}
+        height={2100}
+        fetchPriority="high"
+        className="pointer-events-none absolute inset-0 h-full w-full object-cover opacity-35"
+      />
+
+      {/* Deep espresso & warm amber vignette scrim for WCAG text contrast */}
       <div
         aria-hidden="true"
         className="pointer-events-none absolute inset-0"
         style={{
           background:
-            'radial-gradient(ellipse 75% 55% at 50% 35%, rgba(200, 155, 84, 0.16) 0%, rgba(140, 74, 50, 0.08) 45%, rgba(22, 18, 16, 0.98) 100%)',
+            'radial-gradient(ellipse 80% 60% at 50% 42%, rgba(22, 18, 16, 0.55) 0%, rgba(22, 18, 16, 0.88) 70%, #161210 100%)',
         }}
-      />
-
-      {/* Subtle Gothic sanctuary arch silhouette behind hero */}
-      <img
-        src="/images/hero-sanctuary.svg"
-        alt="Ilustrasi arsitektur sanctuary Ekara Coffee Bukit Jarian bernuansa vintage"
-        width={600}
-        height={750}
-        fetchPriority="high"
-        className="pointer-events-none absolute inset-0 h-full w-full object-cover opacity-20 mix-blend-screen"
       />
 
       {/* Floating candlelight embers */}
       <CandlelightCanvas />
-
-      {/* Bottom vignette fade into next section */}
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-x-0 bottom-0 h-36 bg-gradient-to-t from-[#161210] to-transparent"
-      />
 
       <div className="relative z-10 mx-auto max-w-5xl px-5 text-center sm:px-8">
         <motion.div
@@ -48,16 +42,16 @@ export function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
         >
-          <p className="text-xs font-semibold tracking-[0.26em] text-[#C89B54] uppercase">
+          <p className="text-xs font-medium tracking-[0.28em] text-[#C89B54] uppercase">
             Ekara Coffee &amp; Eatery · Bandung
           </p>
 
-          <h1 className="font-serif-display mt-5 pb-1 text-4xl leading-[1.1] font-semibold tracking-tight text-[#F4EFE6] sm:text-6xl lg:text-7xl">
+          <h1 className="font-serif-display mt-5 pb-2 text-5xl leading-[1.02] font-normal text-[#F4EFE6] sm:text-7xl lg:text-[5.5rem]">
             Your Coffee. Your Home.{' '}
-            <span className="block italic text-[#C89B54] sm:inline">Your Sanctuary.</span>
+            <span className="block font-normal italic text-[#C89B54]">Your Sanctuary.</span>
           </h1>
 
-          <p className="mx-auto mt-6 max-w-[54ch] text-base leading-relaxed text-[#B8ACA0] sm:text-lg">
+          <p className="mx-auto mt-6 max-w-[52ch] text-base leading-relaxed text-[#E3DACF] sm:text-lg">
             Rumah kedua bernuansa vintage dan dark academia di empat sudut Bandung. Kopi aren
             signature, sajian hangat, dan meja biliar hingga pukul 02.00 WIB.
           </p>
@@ -71,13 +65,13 @@ export function Hero() {
         >
           <a
             href="#menu"
-            className="inline-flex min-h-[48px] items-center justify-center whitespace-nowrap rounded-md bg-[#C89B54] px-7 py-3 text-xs font-bold tracking-[0.14em] text-[#161210] uppercase transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#DFB36B] active:scale-[0.98]"
+            className="inline-flex min-h-[48px] items-center justify-center whitespace-nowrap rounded-md bg-[#C89B54] px-8 py-3 text-xs font-bold tracking-[0.16em] text-[#161210] uppercase transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#DFB36B] active:scale-[0.98]"
           >
             Jelajahi Menu
           </a>
           <a
             href="#outlets"
-            className="inline-flex min-h-[48px] items-center justify-center gap-2 whitespace-nowrap rounded-md border border-[#C89B54]/70 bg-[#161210]/60 px-7 py-3 text-xs font-semibold tracking-[0.14em] text-[#F4EFE6] uppercase backdrop-blur-sm transition-all duration-300 hover:border-[#C89B54] hover:bg-[#211B18] active:scale-[0.98]"
+            className="inline-flex min-h-[48px] items-center justify-center gap-2 whitespace-nowrap rounded-md border border-[#C89B54]/80 bg-[#161210]/70 px-8 py-3 text-xs font-semibold tracking-[0.16em] text-[#F4EFE6] uppercase backdrop-blur-sm transition-all duration-300 hover:border-[#C89B54] hover:bg-[#211B18] active:scale-[0.98]"
           >
             <MapPin size={16} className="text-[#C89B54]" aria-hidden="true" />
             <span>Temukan 4 Cabang</span>
@@ -88,7 +82,7 @@ export function Hero() {
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ duration: 0.8, delay: 0.4 }}
-          className="mt-10 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs tracking-wide text-[#B8ACA0]"
+          className="mt-10 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs tracking-wide text-[#D4C9BC]"
         >
           <span className="inline-flex items-center gap-2">
             <Clock size={15} className="text-[#6BB37E]" aria-hidden="true" />
@@ -98,14 +92,14 @@ export function Hero() {
                 : `Buka kembali pukul 07.00 WIB (${formatted} WIB)`}
             </span>
           </span>
-          <span className="text-[#9B8F84]">Bukit Jarian · Gunung Kencana · Lodaya · Panaitan</span>
+          <span className="text-[#B8ACA0]">Bukit Jarian · Gunung Kencana · Lodaya · Panaitan</span>
         </motion.div>
       </div>
 
       <a
         href="#story"
         aria-label="Gulir ke cerita Ekara"
-        className="absolute bottom-6 left-1/2 z-10 inline-flex min-h-[44px] min-w-[44px] -translate-x-1/2 items-center justify-center text-[#C89B54]/80 transition-colors hover:text-[#DFB36B]"
+        className="absolute bottom-6 left-1/2 z-10 inline-flex min-h-[44px] min-w-[44px] -translate-x-1/2 items-center justify-center text-[#C89B54]/85 transition-colors hover:text-[#DFB36B]"
       >
         <ArrowDown size={20} className="animate-bounce" aria-hidden="true" />
       </a>

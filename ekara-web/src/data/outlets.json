@@ -23,7 +23,7 @@
       "description": "Cabang utama bernuansa vintage dan dark academia dengan area indoor nyaman, outdoor luas, dan meja biliar yang ramai oleh mahasiswa Ciumbuleuit.",
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ekara+Coffee+Jl+Bukit+Jarian+No+17+Bandung",
       "gofoodUrl": "https://gofood.co.id/bandung/restaurant/ekara-ekspress-ciumbuleuit-26772adb-ede0-4abf-aee4-80ee0a0d80b1",
-      "image": "/images/hero-sanctuary.svg"
+      "image": "/images/hogwarts-library.jpg"
     },
     {
       "id": "gunung-kencana",
@@ -38,7 +38,7 @@
       "description": "Suasana lebih tenang dan intim di kawasan Ciumbuleuit, dirancang untuk fokus kerja remote, membaca, atau belajar seharian.",
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ekara+Coffee+Jl+Gunung+Kencana+Ciumbuleuit+Bandung",
       "gofoodUrl": "https://gofood.co.id/bandung/restaurant/ekara-ekspress-ciumbuleuit-26772adb-ede0-4abf-aee4-80ee0a0d80b1",
-      "image": "/images/billiard-lounge.svg"
+      "image": "/images/study-corner.jpg"
     },
     {
       "id": "lodaya",
@@ -53,7 +53,7 @@
       "description": "Cabang strategis di area Lengkong yang buka paling pagi pukul 07.00 WIB hingga pukul 02.00 dini hari.",
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ekara+Coffee+Jl+Banteng+No+62+Malabar+Bandung",
       "gofoodUrl": "https://linktr.ee/ekaracoffee",
-      "image": "/images/signature-coffee.svg"
+      "image": "/images/night-cafe.jpg"
     },
     {
       "id": "panaitan",
@@ -68,7 +68,7 @@
       "description": "Berlokasi di pusat kota Sumur Bandung, ideal untuk kopi pagi sebelum beraktivitas maupun pertemuan kerja santai.",
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ekara+Coffee+Jl+Panaitan+No+14+Bandung",
       "gofoodUrl": "https://linktr.ee/ekaracoffee",
-      "image": "/images/signature-food.svg"
+      "image": "/images/ekara-drink.jpg"
     }
   ]
 }
